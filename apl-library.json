@@ -1,0 +1,20 @@
+{
+  "name": "zxcvbn",
+  "package": "zxcvbn",
+  "version": "1.0.0",
+  "title": "مكتبة zxcvbn — مكتبة zxcvbn للغة APL للغة APL",
+  "description": "مكتبة zxcvbn للغة APL. كلمات عربية للغة APL تلف حزمة zxcvbn.",
+  "entry": "zxcvbn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zxcvbn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zxcvbn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zxcvbn"
+}
