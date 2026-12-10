@@ -3,7 +3,7 @@
  "package": "zxcvbn",
  "version": "1.0.0",
  "title": "مكتبة zxcvbn للغة APL",
- "description": "مكتبة zxcvbn للغة APL. كلمات عربية للغة APL تلف حزمة zxcvbn.",
+ "description": "تقدير قوة كلمات المرور بأسماء عربية: الأنماط والتخمين.",
  "entry": "zxcvbn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
